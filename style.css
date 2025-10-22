@@ -1,0 +1,99 @@
+/* === Загальні стилі === */
+body {
+  background: #e0f7fa; /* легкий блакитний фон */
+  font-family: 'Arial', sans-serif;
+  padding: 20px;
+  color: #333;
+}
+
+/* Заголовок */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #00796b; /* темно-бірюзовий */
+  font-weight: 700;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.privat24 {
+    width: 50px;
+}
+
+/* Контейнер таблиці */
+.table-container {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  padding: 15px;
+  transition: transform 0.2s;
+}
+.table-container:hover {
+  transform: translateY(-3px);
+}
+
+/* Таблиця */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+th {
+  background: linear-gradient(135deg, #025b1c, #009334);
+  color: #fff;
+  font-weight: 600;
+}
+
+td {
+  color: #555;
+}
+
+/* Калькулятор */
+#calculator {
+  max-width: 450px;
+  margin: 0 auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  transition: box-shadow 0.2s;
+}
+#calculator:hover {
+  box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+}
+
+#calculator h4 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #00796b;
+}
+
+#calculator input,
+#calculator select,
+#calculator button {
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+#calculator button {
+  font-weight: bold;
+  transition: background 0.2s, transform 0.2s;
+}
+#calculator button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+#result {
+  text-align: center;
+  font-size: 18px;
+  color: #00796b;
+}
